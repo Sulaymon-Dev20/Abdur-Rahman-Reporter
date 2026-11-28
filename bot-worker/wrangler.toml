@@ -1,0 +1,7 @@
+name = "usps-telegram-bot"
+main = "src/index.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+GROUP_CHAT_ID = "-1004363102756"
+ADMIN_CHAT_ID = ""   # optional: your personal chat ID, to get alerts about unknown users
